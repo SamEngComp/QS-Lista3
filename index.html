@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apresentação: Qualidade de Software Smart Trac Ultra</title>
+    <!-- Carrega o Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Configuração da fonte Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        html {
+            /* Ajusta o tamanho da fonte base para 1.2x (120%).
+               Como o Tailwind usa 'rem' para quase tudo, isso vai
+               escalar a interface (fontes, espaçamentos, etc.) proporcionalmente.
+            */
+            font-size: 120%; 
+        }
+
+        /* Define a fonte Inter como padrão */
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #d1d5db; /* text-gray-300 */
+        }
+        
+        /* Estilo para os blocos de conteúdo, similar ao Beamer */
+        .content-block {
+            background-color: #111827; /* bg-gray-900 */
+            border-radius: 0.5rem; /* rounded-lg */
+            padding: 1.5rem; /* p-6 */
+            margin-top: 1.5rem; /* mt-6 */
+            box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06); /* shadow-sm */
+        }
+        
+        .content-block-title {
+            font-weight: 600; /* font-semibold */
+            font-size: 1.125rem; /* text-lg */
+            color: #60a5fa; /* text-blue-400 */
+            margin-bottom: 0.5rem; /* mb-2 */
+        }
+    </style>
+</head>
+<body class="bg-gray-900 flex flex-col min-h-screen">
+
+    <!-- Cabeçalho removido conforme solicitado -->
+
+    <!-- Container Principal da Apresentação -->
+    <main id="presentation-container" class="flex-grow flex items-center justify-center py-8 px-4">
+        
+        <!-- Deck de Slides (Tela da Apresentação) -->
+        <div id="slide-deck" class="bg-gray-800 rounded-lg shadow-2xl w-full max-w-6xl aspect-[16/9] overflow-hidden flex flex-col justify-between">
+            
+            <!-- Os slides serão injetados aqui, mas para um único arquivo, definimos todos e controlamos a visibilidade -->
+            
+            <!-- Slide 0: Título -->
+            <section class="slide w-full h-full flex flex-col justify-center items-center text-center p-6 md:p-12">
+                <h1 class="text-4xl md:text-5xl font-bold text-blue-400">Análise de Qualidade de Produto de Software</h1>
+                <h2 class="text-2xl md:text-3xl font-light text-gray-300 mt-4">Estudo de Caso: Smart Trac Ultra (TRACTIAN)</h2>
+                <p class="text-xl text-gray-400 mt-12">Baseado no Modelo ISO/IEC 25010</p>
+                <p class="text-lg text-gray-500 mt-2">Análise de Qualidade de Software</p>
+            <!-- Adicionando os nomes dos autores -->
+            <div class="mt-12 text-gray-400 text-lg">
+                <p>SAMUEL SALES FURTADO <span class="ml-4 text-gray-500">413384</span></p>
+                <p>GABRIEL LAURINDO SAMPAIO <span class="ml-4 text-gray-500">495579</span></p>
+                <p>FRANCISCO LAURINDO <span class="ml-4 text-gray-500">584339</span></p>
+            </div>
+            </section>
+
+            <!-- Slide 1: Sumário (Removido) -->
+            
+            <!-- Slide 1: Modelo de Qualidade (ISO) (Era Slide 2) -->
+            <section class="slide hidden w-full h-full flex flex-col p-6 md:p-12">
+                <h1 class="text-3xl font-bold text-blue-400 mb-6 pb-2 border-b-2 border-blue-700">Modelo de Qualidade de Produto (ISO/IEC 25010)</h1>
+                <ul class="list-disc list-inside space-y-4 text-lg text-gray-300 leading-relaxed">
+                    <li>Esta análise avalia o produto <strong class="font-semibold text-gray-100">Smart Trac Ultra</strong> da TRACTIAN.</li>
+                    <li>O modelo de qualidade foca em três visões principais:
+                        <ul class="list-circle list-inside ml-6 mt-4 space-y-2">
+                            <li><strong class="font-semibold">Qualidade Interna:</strong> Atributos do sistema (estrutura, design) avaliados sem execução.</li>
+                            <li><strong class="font-semibold">Qualidade Externa:</strong> Percepção do usuário durante a operação.</li>
+                            <li><strong class="font-semibold">Qualidade em Uso:</strong> Eficácia do sistema em um contexto real de uso.</li>
+                    </ul>
+                </li>
+            </ul>
+            <!-- Container para as imagens -->
+                <div class="flex flex-col md:flex-row justify-center items-center gap-4 mt-8 w-full max-w-xl mx-auto">
+                    <img src="https://imgix.tractian.com/website/pages/melhor-sensor-de-vibracao/en/easy-to-sue.png?auto=format%2Ccompress&cs=origin&fit=max&q=75&w=1080" alt="Sensor TRACTIAN em equipamento industrial" class="w-full md:w-1/2 h-auto rounded-lg shadow-md max-h-[150px] object-cover">
+                    <img src="https://imgix.tractian.com/website/pages/melhor-sensor-de-vibracao/en/hands-on-support.png?auto=format%2Ccompress&cs=origin&fit=max&q=75&w=1080" alt="Engenheiros da TRACTIAN em ambiente industrial" class="w-full md:w-1/2 h-auto rounded-lg shadow-md max-h-[150px] object-cover">
+                </div>
+            
+        </section>
+        
+        <!-- Slide 2: Intro Qualidade Interna (Era Slide 3) -->
+            <section class="slide hidden w-full h-full flex flex-col p-6 md:p-12">
+                <h1 class="text-3xl font-bold text-blue-400 mb-6 pb-2 border-b-2 border-blue-700">1. Qualidade Interna</h1>
+                <div class="flex-grow flex items-center justify-center">
+                    <p class="text-2xl italic text-gray-400 text-center max-w-4xl leading-relaxed">
+                        "Estas características referem-se a atributos do sistema que podem ser avaliados sem a necessidade de execução do software, focando na estrutura e design do produto."
+                    </p>
+                </div>
+            </section>
+            
+            <!-- Slide 3: Funcionalidade (Era Slide 4) -->
+            <section class="slide hidden w-full h-full flex flex-col p-6 md:p-12">
+                <h1 class="text-3xl font-bold text-blue-400 mb-6 pb-2 border-b-2 border-blue-700">Qualidade Interna: Funcionalidade</h1>
+                
+                <div class="content-block">
+                    <h3 class="content-block-title">Adequação Funcional</h3>
+                    <p class="text-gray-300 text-lg leading-relaxed">O Smart Trac Ultra oferece monitoramento contínuo de ativos, detectando mais de 70 tipos de falhas (desbalanceamento, desgaste de rolamentos) usando sensores de vibração, temperatura e horímetro.</p>
+                </div>
+
+                <div class="content-block">
+                    <h3 class="content-block-title">Correção Funcional</h3>
+                    <p class="text-gray-300 text-lg leading-relaxed">A precisão na coleta e análise dos dados permite a identificação precisa de falhas, contribuindo para a manutenção preditiva eficiente.</p>
+                </div>
+            </section>
+            
+            <!-- Slide 4: Desempenho (Era Slide 5) -->
+            <section class="slide hidden w-full h-full flex flex-col p-6 md:p-12">
+                <h1 class="text-3xl font-bold text-blue-400 mb-6 pb-2 border-b-2 border-blue-700">Qualidade Interna: Desempenho</h1>
+                
+                <div class="content-block">
+                    <h3 class="content-block-title">Comportamento Temporal</h3>
+                    <p class="text-gray-300 text-lg leading-relaxed">O sistema realiza coletas a cada 5 minutos, garantindo dados atualizados para análise em tempo real.</p>
+                </div>
+
+                <div class="content-block">
+                    <h3 class="content-block-title">Utilização de Recursos</h3>
+                    <p class="text-gray-300 text-lg leading-relaxed">A comunicação via 3G/LTE permite operação contínua sem depender de Wi-Fi, otimizando o uso de recursos.</p>
+                </div>
+            </section>
+            
+            <!-- Slide 5: Segurança e Compatibilidade (Era Slide 6) -->
+            <section class="slide hidden w-full h-full flex flex-col p-6 md:p-12">
+                <h1 class="text-3xl font-bold text-blue-400 mb-6 pb-2 border-b-2 border-blue-700">Qualidade Interna: Segurança e Compatibilidade</h1>
+                
+                <div class="content-block">
+                    <h3 class="content-block-title">Segurança (Confidencialidade)</h3>
+                    <p class="text-gray-300 text-lg leading-relaxed">A criptografia AES nas transmissões de dados assegura a proteção das informações sensíveis dos ativos monitorados.</p>
+                </div>
+
+                <div class="content-block">
+                    <h3 class="content-block-title">Compatibilidade (Interoperabilidade)</h3>
+                    <p class="text-gray-300 text-lg leading-relaxed">O sistema é projetado para integração com outras plataformas de gestão (ex: sistemas ERP), facilitando a troca de informações.</p>
+                </div>
+            </section>
+
+            <!-- Slide 6: Intro Qualidade Externa (Era Slide 7) -->
+            <section class="slide hidden w-full h-full flex flex-col p-6 md:p-12">
+                <h1 class="text-3xl font-bold text-blue-400 mb-6 pb-2 border-b-2 border-blue-700">2. Qualidade Externa</h1>
+                <div class="flex-grow flex items-center justify-center">
+                    <p class="text-2xl italic text-gray-400 text-center max-w-4xl leading-relaxed">
+                        "Estas características dizem respeito à percepção dos usuários sobre o desempenho do sistema durante sua operação."
+                    </p>
+                </div>
+            </section>
+
+            <!-- Slide 7: Usabilidade (Era Slide 8) -->
+            <section class="slide hidden w-full h-full flex flex-col p-6 md:p-12">
+                <h1 class="text-3xl font-bold text-blue-400 mb-6 pb-2 border-b-2 border-blue-700">Qualidade Externa: Usabilidade</h1>
+                
+                <div class="content-block">
+                    <h3 class="content-block-title">Aprendibilidade</h3>
+                    <p class="text-gray-300 text-lg leading-relaxed">A instalação Plug &amp; Play e a interface intuitiva facilitam o aprendizado e uso do sistema.</p>
+                </div>
+
+                <div class="content-block">
+                    <h3 class="content-block-title">Operabilidade</h3>
+                    <p class="text-gray-300 text-lg leading-relaxed">A interface acessível via dispositivos móveis e web permite fácil operação do sistema.</p>
+                </div>
+            </section>
+            
+            <!-- Slide 8: Confiabilidade e Manutenibilidade (Era Slide 9) -->
+            <section class="slide hidden w-full h-full flex flex-col p-6 md:p-12">
+                <h1 class="text-3xl font-bold text-blue-400 mb-6 pb-2 border-b-2 border-blue-700">Qualidade Externa: Confiabilidade e Manutenibilidade</h1>
+                
+                <div class="content-block">
+                    <h3 class="content-block-title">Confiabilidade (Disponibilidade)</h3>
+                    <p class="text-gray-300 text-lg leading-relaxed">O sistema opera continuamente, com alta disponibilidade, permitindo monitoramento constante dos ativos.</p>
+                </div>
+
+                <div class="content-block">
+                    <h3 class="content-block-title">Manutenibilidade (Analisabilidade)</h3>
+                    <p class="text-gray-300 text-lg leading-relaxed">A plataforma fornece relatórios detalhados e históricos de falhas, facilitando a análise e diagnóstico.</p>
+                </div>
+            </section>
+            
+            <!-- Slide 9: Portabilidade (Era Slide 10) -->
+            <section class="slide hidden w-full h-full flex flex-col p-6 md:p-12">
+                <h1 class="text-3xl font-bold text-blue-400 mb-6 pb-2 border-b-2 border-blue-700">Qualidade Externa: Portabilidade</h1>
+                
+                <div class="content-block">
+                    <h3 class="content-block-title">Adaptabilidade</h3>
+                    <p class="text-gray-300 text-lg leading-relaxed">O sistema é projetado para ser utilizado em diferentes ambientes industriais, adaptando-se às necessidades específicas de cada operação.</p>
+                </div>
+            </section>
+
+            <!-- Slide 10: Intro Qualidade em Uso (Era Slide 11) -->
+            <section class="slide hidden w-full h-full flex flex-col p-6 md:p-12">
+                <h1 class="text-3xl font-bold text-blue-400 mb-6 pb-2 border-b-2 border-blue-700">3. Qualidade em Uso</h1>
+                <div class="flex-grow flex items-center justify-center">
+                    <p class="text-2xl italic text-gray-400 text-center max-w-4xl leading-relaxed">
+                        "Estas características referem-se à eficácia do sistema em um contexto real de uso, considerando a experiência do usuário final."
+                    </p>
+                </div>
+            </section>
+            
+            <!-- Slide 11: Eficiência e Satisfação (Era Slide 12) -->
+            <section class="slide hidden w-full h-full flex flex-col p-6 md:p-12">
+                <h1 class="text-3xl font-bold text-blue-400 mb-6 pb-2 border-b-2 border-blue-700">Qualidade em Uso: Eficiência e Satisfação</h1>
+                
+                <div class="content-block">
+                    <h3 class="content-block-title">Eficiência</h3>
+                    <p class="text-gray-300 text-lg leading-relaxed">O sistema permite monitoramento em tempo real, com alertas imediatos para falhas, otimizando o tempo de resposta da equipe de manutenção.</p>
+                </div>
+
+                <div class="content-block">
+                    <h3 class="content-block-title">Satisfação (Utilidade, Conforto, Confiança)</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-300 text-lg leading-relaxed">
+                        <li><strong class="font-semibold">Utilidade:</strong> Fornece informações valiosas para a tomada de decisões.</li>
+                        <li><strong class="font-semibold">Conforto:</strong> A interface amigável e a operação contínua contribuem para uma experiência satisfatória.</li>
+                        <li><strong class="font-semibold">Confiança:</strong> A precisão na detecção de falhas aumenta a confiança dos usuários.</li>
+                    </ul>
+                </div>
+            </section>
+            
+            <!-- Slide 12: Ausência de Risco (Era Slide 13) -->
+            <section class="slide hidden w-full h-full flex flex-col p-6 md:p-12">
+                <h1 class="text-3xl font-bold text-blue-400 mb-6 pb-2 border-b-2 border-blue-700">Qualidade em Uso: Ausência de Risco</h1>
+                
+                <div class="content-block">
+                    <h3 class="content-block-title">Mitigação de Risco</h3>
+                    <p class="text-gray-300 text-lg leading-relaxed">A detecção precoce de falhas potenciais reduz o risco de paradas inesperadas e danos aos ativos.</p>
+                </div>
+            </section>
+            
+            <!-- Slide 13: Referências (Era Slide 14) -->
+            <section class="slide hidden w-full h-full flex flex-col p-6 md:p-12">
+                <h1 class="text-3xl font-bold text-blue-400 mb-6 pb-2 border-b-2 border-blue-700">Referências</h1>
+                
+                <div class="content-block text-gray-300 text-lg leading-relaxed">
+                    <ul class="space-y-4">
+                        <li>
+                            ISO/IEC 25010:2011. Systems and software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — System and software quality models.
+                            <br>
+                            <em class="text-base text-gray-500">Disponível em: https://www.iso.org/standard/35733.html</em>
+                        </li>
+                        <li>
+                            Tractian. Smart Trac Ultra.
+                            <br>
+                            <em class="text-base text-gray-500">Disponível em: https://tractian.com/smart-trac-ultra</em>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Slide 14: Obrigado! (Era Slide 15) -->
+            <section class="slide hidden w-full h-full flex flex-col justify-center items-center text-center p-6 md:p-12 bg-blue-900 text-blue-300">
+                <h1 class="text-6xl md:text-7xl font-bold">Obrigado!</h1>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Controles de Navegação (Rodapé) -->
+    <footer class="bg-gray-900 py-4 px-4">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <button id="prevBtn" class="bg-blue-600 text-white px-6 py-2 rounded-lg shadow-md hover:bg-blue-700 disabled:bg-gray-600 disabled:cursor-not-allowed transition duration-150 ease-in-out">
+                Anterior
+            </button>
+            <span id="slide-counter" class="text-gray-400 font-medium text-lg">
+                Slide 1 / 15
+            </span>
+            <button id="nextBtn" class="bg-blue-600 text-white px-6 py-2 rounded-lg shadow-md hover:bg-blue-700 disabled:bg-gray-600 disabled:cursor-not-allowed transition duration-150 ease-in-out">
+                Próximo
+            </button>
+        </div>
+    </footer>
+
+    <!-- Lógica JavaScript para o SPA -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const slides = document.querySelectorAll('.slide');
+            const prevBtn = document.getElementById('prevBtn');
+            const nextBtn = document.getElementById('nextBtn');
+            const slideCounter = document.getElementById('slide-counter');
+            
+            let currentSlide = 0;
+            const totalSlides = slides.length;
+
+            // Função para mostrar o slide
+            function showSlide(n) {
+                // Esconde todos os slides
+                slides.forEach((slide) => {
+                    slide.classList.add('hidden');
+                });
+
+                // Mostra o slide atual
+                slides[n].classList.remove('hidden');
+
+                // Atualiza o contador
+                slideCounter.textContent = `Slide ${n + 1} / ${totalSlides}`;
+
+                // Habilita/desabilita botões
+                prevBtn.disabled = (n === 0);
+                nextBtn.disabled = (n === totalSlides - 1);
+            }
+
+            // Funções de próximo/anterior
+            function nextSlide() {
+                if (currentSlide < totalSlides - 1) {
+                    currentSlide++;
+                    showSlide(currentSlide);
+                }
+            }
+
+            function prevSlide() {
+                if (currentSlide > 0) {
+                    currentSlide--;
+                    showSlide(currentSlide);
+                }
+            }
+            
+            // Adiciona eventos aos botões
+            prevBtn.addEventListener('click', prevSlide);
+            nextBtn.addEventListener('click', nextSlide);
+
+            // Adiciona navegação pelo teclado (Setas Esquerda/Direita)
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'ArrowRight') {
+                    nextSlide();
+                } else if (e.key === 'ArrowLeft') {
+                    prevSlide();
+                }
+            });
+
+            // Mostra o primeiro slide ao carregar
+            showSlide(currentSlide);
+        });
+    </script>
+</body>
+</html>
+
+
+
+
+
