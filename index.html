@@ -52,7 +52,8 @@
     <main id="presentation-container" class="flex-grow flex items-center justify-center py-8 px-4">
         
         <!-- Deck de Slides (Tela da Apresentação) -->
-        <div id="slide-deck" class="bg-gray-800 rounded-lg shadow-2xl w-full max-w-6xl aspect-[16/9] overflow-hidden flex flex-col justify-between">
+        <div id="slide-deck" class="bg-gray-800 rounded-lg shadow-2xl w-full max-w-6xl min-h-[70vh] md:min-h-[75vh] lg:min-h-[80vh] overflow-y-auto flex flex-col justify-between">
+
             
             <!-- Os slides serão injetados aqui, mas para um único arquivo, definimos todos e controlamos a visibilidade -->
             
@@ -287,7 +288,8 @@
     </main>
 
     <!-- Controles de Navegação (Rodapé) -->
-    <footer class="bg-gray-900 py-4 px-4">
+    <footer class="bg-gray-900 py-4 px-4 fixed bottom-0 left-0 w-full">
+
         <div class="max-w-6xl mx-auto flex justify-between items-center">
             <button id="prevBtn" class="bg-blue-600 text-white px-6 py-2 rounded-lg shadow-md hover:bg-blue-700 disabled:bg-gray-600 disabled:cursor-not-allowed transition duration-150 ease-in-out">
                 Anterior
